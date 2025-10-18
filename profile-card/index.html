@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <article class="profile-card" data-testid="test-profile-card">
+    <header>
+      <h2 data-testid="test-user-name">Igboke Chukwuebuka Fidelis</h2>
+    </header>
+
+    <figure>
+      <img 
+        src="https://via.placeholder.com/150" 
+        alt="User avatar" 
+        data-testid="test-user-avatar"
+      />
+    </figure>
+
+    <p data-testid="test-user-bio">
+      Passionate electrical engineer and founder of EL-FIDECH ELECTRICAL, specializing in residential wiring, industrial installations, and solar systems.
+    </p>
+
+    <p>
+      Current Time (ms): 
+      <span data-testid="test-user-time" id="user-time"></span>
+    </p>
+
+    <nav data-testid="test-user-social-links" aria-label="Social Links">
+      <ul>
+        <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
+      </ul>
+    </nav>
+
+    <section aria-labelledby="hobbies-title">
+      <h3 id="hobbies-title">Hobbies</h3>
+      <ul data-testid="test-user-hobbies">
+        <li>Electrical Projects</li>
+        <li>Reading</li>
+        <li>Networking</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="dislikes-title">
+      <h3 id="dislikes-title">Dislikes</h3>
+      <ul data-testid="test-user-dislikes">
+        <li>Power Outages</li>
+        <li>Low Quality Tools</li>
+      </ul>
+    </section>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
