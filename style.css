@@ -1,0 +1,230 @@
+/* ================================
+   EL-FIDECH ELECTRICAL Official Style
+   Theme: Blue 💙 & Yellow 💛 (Modern Corporate)
+   Author: Igboke Chukwuebuka Fidelis
+   ================================ */
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #e8f0ff 0%, #fffbea 100%);
+  color: #1e1e2f;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Navigation Bar */
+nav {
+  background: linear-gradient(90deg, #004aad, #f6c90e);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #002b6b;
+}
+
+/* Home Section */
+.home {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: white;
+  border-radius: 16px;
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 1000px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.home img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #004aad;
+  margin-bottom: 1rem;
+}
+
+.home h2 {
+  color: #004aad;
+  font-size: 2rem;
+}
+
+.home p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 0.5rem;
+}
+
+/* About Me Page */
+main {
+  padding: 2rem;
+  width: 90%;
+  max-width: 900px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+main section {
+  margin-bottom: 2rem;
+}
+
+main h2 {
+  color: #004aad;
+  border-left: 6px solid #f6c90e;
+  padding-left: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+main p {
+  color: #333;
+  font-size: 1rem;
+  margin-left: 0.5rem;
+}
+
+/* Contact Page */
+form {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #004aad;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #cbd5e0;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #004aad;
+  box-shadow: 0 0 0 4px rgba(0, 74, 173, 0.15);
+  outline: none;
+}
+
+form button {
+  background: linear-gradient(90deg, #004aad, #f6c90e);
+  color: white;
+  border: none;
+  padding: 0.9rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Success & Error Messages */
+.success {
+  color: #007e33;
+  font-weight: 600;
+  background: #e6ffe9;
+  border-left: 4px solid #007e33;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  border-radius: 6px;
+}
+
+.error {
+  color: #b00020;
+  background: #ffeaea;
+  border-left: 4px solid #b00020;
+  padding: 0.6rem;
+  border-radius: 6px;
+  margin-top: -0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+  background: #004aad;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  letter-spacing: 0.5px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .home {
+    padding: 2.5rem 1rem;
+  }
+
+  main {
+    padding: 1.5rem;
+  }
+
+  form {
+    padding: 1.5rem;
+  }
+}
